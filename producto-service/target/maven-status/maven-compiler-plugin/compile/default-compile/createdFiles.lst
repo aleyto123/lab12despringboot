@@ -1,0 +1,7 @@
+com\tecsup\model\Producto.class
+com\tecsup\services\ProductoService.class
+com\tecsup\client\CategoriaClient.class
+com\tecsup\dto\CategoriaDTO.class
+com\tecsup\ProductoServiceApplication.class
+com\tecsup\controller\ProductoController.class
+com\tecsup\repository\ProductoRepository.class

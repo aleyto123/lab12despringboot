@@ -1,0 +1,9 @@
+com\tecsup\client\ClienteClient.class
+com\tecsup\controller\PedidoController.class
+com\tecsup\repository\PedidoRepository.class
+com\tecsup\PedidoServiceApplication.class
+com\tecsup\dto\ClienteDTO.class
+com\tecsup\dto\ProductoDTO.class
+com\tecsup\model\Pedido.class
+com\tecsup\services\PedidoService.class
+com\tecsup\client\ProductoClient.class

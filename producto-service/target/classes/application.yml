@@ -1,0 +1,31 @@
+spring:
+  profiles:
+    active: dev
+---
+server:
+  port: 8083
+
+spring:
+  config:
+    activate:
+      on-profile: dev
+  application:
+    name: producto-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/bd_producto_dev?createDatabaseIfNotExist=true&serverTimezone=UTC
+    username: root
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+empresa:
+  ambiente: desarrollo
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka

@@ -1,0 +1,5 @@
+com\tecsup\repository\ClienteRepository.class
+com\tecsup\services\ClienteService.class
+com\tecsup\model\Cliente.class
+com\tecsup\ClienteServiceApplication.class
+com\tecsup\controller\ClienteController.class

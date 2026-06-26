@@ -1,0 +1,5 @@
+com\tecsup\repository\CategoriaRepository.class
+com\tecsup\controller\CategoriaController.class
+com\tecsup\services\CategoriaService.class
+com\tecsup\model\Categoria.class
+com\tecsup\CategoriaServiceApplication.class
