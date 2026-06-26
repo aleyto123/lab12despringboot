@@ -85,12 +85,4 @@ POST `http://localhost:8085/api/pedidos`
 
 GET `http://localhost:8085/api/pedidos/1`
 
-La respuesta incluye datos del pedido, cliente y producto usando OpenFeign.
 
-## Conclusiones sugeridas
-
-1. Eureka permite que los microservicios se registren y descubran entre si usando nombres logicos.
-2. OpenFeign simplifica la comunicacion REST porque permite declarar clientes como interfaces.
-3. Cada microservicio debe mantener su propia base de datos para evitar acoplamiento directo.
-4. Los pedidos guardan solo identificadores de cliente y producto, y completan la informacion al consultar.
-5. Las validaciones ayudan a proteger la integridad de los datos antes de guardar registros.
